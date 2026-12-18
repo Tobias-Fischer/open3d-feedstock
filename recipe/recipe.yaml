@@ -120,6 +120,9 @@ requirements:
     - msgpack-cxx
     - minizip
     - vtk
+    # vtk's CMake config asks for FastFloat 8 but vtk does not pin it, so
+    # fast_float 9 in host makes VTK::fast_float unresolvable at configure time.
+    - fast_float 8.*
     - qt6-main
     - libpng
     - pybind11
